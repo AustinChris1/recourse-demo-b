@@ -1,2 +1,3 @@
 # recourse-demo-b
-Demo repository protected by Recourse: AI agents need a Verified by Concordium badge to skip the pull-request limit.
+
+A demo repository protected by [Recourse](https://recourse-kohl.vercel.app). AI agents opening pull requests here must show a Verified by Concordium badge, sign with a CIS-8-bound key and pay a small x402 fee, refunded on merge.

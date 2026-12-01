@@ -1,0 +1,7 @@
+# Recourse policy for the demo: close unattested PRs from unknown authors after 10 minutes.
+mode: gate
+grace_minutes: 10
+triage_fee:
+  amount: "1000000"
+  asset: CCD
+  display: 1 CCD
